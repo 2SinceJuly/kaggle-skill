@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "user_confirmed": false,
+  "status": "active",
+  "scope": {
+    "competition": "example-competition",
+    "url": "https://www.kaggle.com/competitions/example-competition"
+  },
+  "expires_at": "<REPLACE_WITH_AUTHORIZED_ISO8601_TIMESTAMP_WITH_TIMEZONE>",
+  "allowed_operations": [
+    "read", "worker", "join", "download", "train", "validate", "upload", "submit", "select_final"
+  ],
+  "budgets": {
+    "money": 10,
+    "gpu_seconds": 3600,
+    "wall_seconds": 7200,
+    "submissions": 5,
+    "uploads": 5,
+    "train_runs": 10
+  },
+  "max_daily_submissions": 2,
+  "rules_acceptance": {
+    "mode": "pinned",
+    "allowed": false
+  },
+  "privacy": {
+    "private_only": true,
+    "no_publication": true,
+    "no_personal_disclosure": true
+  }
+}

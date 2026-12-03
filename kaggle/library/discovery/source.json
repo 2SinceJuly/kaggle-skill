@@ -1,0 +1,8 @@
+{
+  "upstream": "https://github.com/faridrashidi/kaggle-solutions",
+  "commit": "2eaf7bbe9e541c1b127b860f0b27403c15d98771",
+  "file": "data/competitions.yml",
+  "downloaded": "2026-11-19",
+  "sha256": "c2a72fa08a46b2d155b88b6c885f5b887ba1cf93270031dd837d19a17fff846f",
+  "usage": "Discovery index; verify methods, licenses and placements in participant or organizer sources."
+}

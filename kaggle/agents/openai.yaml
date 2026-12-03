@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kaggle 比赛助手"
+  short_description: "研究公开方案，按时间与算力设计实验，独立验证并复核最终提交"
+  default_prompt: "用 $kaggle 检查当前比赛的规则和公开方案，根据剩余时间、算力和已有验证结果建议下一步实验。"
